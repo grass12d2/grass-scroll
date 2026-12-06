@@ -26,7 +26,8 @@ Grass Scroll combines [Scrollapp](https://github.com/fromis-9/scrollapp) by from
 
 ## Installation
 
-1. Build the app from source (see [Building from Source](#building-from-source)), then drag Grass Scroll into **Applications** and open it from there.
+1. Download `GrassScroll-v….dmg` from the [latest release](https://github.com/grass12d2/grass-scroll/releases/latest), or build the app from source (see [Building from Source](#building-from-source)). Drag Grass Scroll into **Applications**.
+   The app isn't notarized by Apple, so the first time, Control-click it in Applications and choose **Open**, then **Open** again. On macOS Sequoia or later, open it once, then click **Open Anyway** in **System Settings → Privacy & Security**.
 2. Grant **Accessibility** access when prompted. On macOS Ventura or later, go to **System Settings → Privacy & Security → Accessibility**. On Monterey, go to **System Preferences → Security & Privacy → Privacy → Accessibility**.
 3. If macOS also prompts for **Input Monitoring**, enable Grass Scroll in that section. You can check both permissions from **Settings → Permissions…** in the Grass Scroll menu. Quit and reopen Grass Scroll after changing permissions.
 

@@ -27,12 +27,19 @@ mkdir "$payload"
 staged_app="$payload/Grass Scroll.app"
 cp -R "$app" "$staged_app"
 
+# Ad hoc signatures whose designated requirement is the bundle ID rather than the code's hash, so
+# macOS keeps the Accessibility permission when a later version replaces this one.
+sign() {
+    local identifier
+    identifier=$(/usr/bin/plutil -extract CFBundleIdentifier raw "$1/Contents/Info.plist")
+    codesign --force --sign - --timestamp=none -r="designated => identifier \"$identifier\"" "$1"
+}
 # Sign nested code first so the login helper retains its own bundle identifier.
 login_helper="$staged_app/Contents/Library/LoginItems/GrassScrollLoginHelper.app"
 if [ -d "$login_helper" ]; then
-    codesign --force --sign - --timestamp=none "$login_helper"
+    sign "$login_helper"
 fi
-codesign --force --sign - --timestamp=none "$staged_app"
+sign "$staged_app"
 codesign --verify --strict --deep "$staged_app"
 ln -s /Applications "$payload/Applications"
 
