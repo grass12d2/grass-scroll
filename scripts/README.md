@@ -25,7 +25,7 @@ Creates an ad hoc signed DMG for local testing from a built Grass Scroll.app.
 ./scripts/create_dmg_from_app.sh "/path/to/Grass Scroll.app"
 ```
 
-**Output** uses the built app’s version, for example `GrassScroll-v2.0.0-Xcode.dmg`.
+**Output** uses the built app’s version, for example `GrassScroll-v2.0.0.dmg`.
 
 ## Quick Start
 

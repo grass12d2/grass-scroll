@@ -18,7 +18,7 @@ if [[ ! "$version" =~ ^[0-9]+(\.[0-9]+){0,2}$ ]]; then
     exit 1
 fi
 
-filename="GrassScroll-v${version}-Xcode.dmg"
+filename="GrassScroll-v${version}.dmg"
 work_dir=$(mktemp -d "$PWD/.grassscroll-dmg.XXXXXX")
 trap 'rm -rf "$work_dir"' EXIT
 payload="$work_dir/payload"
