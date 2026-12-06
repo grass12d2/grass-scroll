@@ -1,0 +1,21 @@
+Grass Scroll
+Licensed under the GNU General Public License v3.0 (see LICENSE).
+
+Grass Scroll is based on Scrollapp by fromis-9
+<https://github.com/fromis-9/scrollapp>, licensed under the GNU General
+Public License v3.0.
+
+The scrolling direction feature (GrassScroll/ScrollReverser, the bridging
+header and the matching tests) is adapted from Scroll Reverser
+<https://github.com/pilotmoon/Scroll-Reverser>, licensed under the Apache
+License 2.0 (see LICENSE-APACHE-2.0). It was translated from Objective-C to
+Swift and changed to fit Grass Scroll. Scroll Reverser's own notice follows:
+
+    Scroll Reverser
+    Copyright 2011 Nicholas Moore
+
+    This software is released under the the Apache 2.0 License (see LICENSE).
+
+    The name "Scroll Reverser" and the application icon are
+    trademarks and may not be used by derivatve works (except as required to
+    describe the origin of the work).

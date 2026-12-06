@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE dictionary SYSTEM "file://localhost/System/Library/DTDs/sdef.dtd">
+<dictionary xmlns:xi="http://www.w3.org/2003/XInclude" title="Grass Scroll Terminology">
+    <xi:include href="file:///System/Library/ScriptingDefinitions/CocoaStandard.sdef" xpointer="xpointer(/dictionary/suite)"/>
+    <suite name="Grass Scroll Suite" code="GSsr" description="Grass Scroll scripting.">
+        <class name="application" code="capp" description="Grass Scroll." inherits="application">
+            <cocoa class="NSApplication"/>
+            <property name="reverse scrolling" code="GSrv" type="boolean"
+                description="Whether vertical or horizontal scrolling is reversed. Setting it turns both on or off.">
+                <cocoa key="reverseScrolling"/>
+            </property>
+        </class>
+    </suite>
+</dictionary>

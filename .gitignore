@@ -97,7 +97,7 @@ iOSInjectionProject/
 build/
 *.app
 *.dmg
-.scrollapp-dmg.*/
+.grassscroll-dmg.*/
 
 # Local signing credentials and provisioning profiles
 *.p12

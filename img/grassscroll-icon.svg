@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E9FBD8"/>
+      <stop offset="0.55" stop-color="#B8EB8C"/>
+      <stop offset="1" stop-color="#7BCB4F"/>
+    </linearGradient>
+    <linearGradient id="bladeDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3FA535"/>
+      <stop offset="1" stop-color="#1E6B2A"/>
+    </linearGradient>
+    <linearGradient id="bladeLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6CCB45"/>
+      <stop offset="1" stop-color="#2F8A31"/>
+    </linearGradient>
+    <clipPath id="body"><rect x="100" y="100" width="824" height="824" rx="185"/></clipPath>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0B3D14" flood-opacity="0.35"/>
+    </filter>
+    <filter id="iconShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g filter="url(#iconShadow)">
+    <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#sky)"/>
+  </g>
+  <g clip-path="url(#body)">
+    <!-- back row of grass -->
+    <path fill="url(#bladeLight)" d="M100 760 Q150 640 170 560 Q190 660 215 720 Q240 600 275 520 Q285 640 310 700 Q345 590 390 540 Q380 650 400 710 Q440 620 470 600 Q465 680 490 720 Q530 640 560 610 Q560 690 585 720 Q620 610 665 560 Q655 660 680 715 Q715 620 750 590 Q745 670 770 715 Q805 600 845 540 Q840 650 860 705 Q890 640 924 600 L924 924 L100 924 Z"/>
+    <!-- front row of grass -->
+    <path fill="url(#bladeDark)" d="M100 820 Q135 740 150 660 Q170 750 195 800 Q225 700 260 640 Q262 740 285 795 Q320 720 350 690 Q350 770 372 810 Q405 740 440 715 Q438 790 460 820 Q495 760 525 740 Q525 800 548 830 Q585 750 620 715 Q615 790 640 825 Q675 745 710 700 Q705 780 728 820 Q765 750 800 720 Q795 790 820 822 Q860 740 895 690 Q900 760 924 800 L924 924 L100 924 Z"/>
+  </g>
+  <!-- scroll arrows -->
+  <g filter="url(#shadow)" fill="#FFFFFF">
+    <rect x="482" y="300" width="60" height="300" rx="30"/>
+    <path d="M512 196 L630 330 Q642 345 626 352 L398 352 Q382 345 394 330 Z" stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round"/>
+    <path d="M512 704 L630 570 Q642 555 626 548 L398 548 Q382 555 394 570 Z" stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round"/>
+    <circle cx="512" cy="450" r="48" fill="#2F8A31" stroke="#FFFFFF" stroke-width="20"/>
+  </g>
+</svg>
